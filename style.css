@@ -3,6 +3,7 @@
     padding: 0px;
     margin: 0px;
     box-sizing: border-box;
+    line-height: 1.5em;
 }
 
 .guidon-logo {
@@ -36,9 +37,9 @@ main {
     flex-direction: column;
     justify-content: center;
     flex: 1;
-    line-height: 1.5em;
 }
 
+/* headline */
 .headline {
     display: flex;
     flex-direction: column;
@@ -72,11 +73,9 @@ hr {
     margin-bottom: 1em;
 }
 
-/* Main text of the article section */
-
-.article-text > p,
-.article-text > h3 {
-    margin-bottom: 2em;
+/* Main text of the article */
+.article-text > p, .article-text > h3 {
+    margin-bottom: 1.5em;
 }
 
 /* feedback section */
@@ -91,7 +90,12 @@ hr {
     margin-bottom: 1em;
 }
 
-/* Related articles */
+#post-comment {
+    width: 10em;
+    padding: 0.5em;
+}
+
+/* Related articles and from other staffs articles*/
 .related-articles,
 .from-other-staffs-articles {
     display: flex;
@@ -119,4 +123,84 @@ hr {
     width: 100%;
     height: 280px;
     object-fit: cover;
+}
+
+.from-other-staffs-articles {
+    margin-bottom: 3em;
+}
+
+/* Tell us what you think section */
+.tell-us-what-you-think {
+    display: flex;
+    justify-content: space-between;
+    gap: 2em;
+}
+
+.tell-us-what-you-think-wrapper-1,
+.tell-us-what-you-think-wrapper-2 {
+    display: flex;
+    flex-direction: column;
+}
+
+#send {
+    margin: 1.5em 0;
+    width: 10em;
+    padding: 0.5em;
+}
+
+/* footer */
+footer {
+    display: flex;
+    flex-direction: column;
+    background-color: #1c4480;
+    color: white;
+    padding: 1em;
+}
+
+/* footer - top */
+footer > .top {
+    display: flex;
+    width: auto;
+    height: 208px;
+    padding: 1em;
+    gap: 0.5em;
+}
+
+.footer-top-section-1,
+.footer-top-section-2,
+.footer-top-section-3,
+.footer-top-section-4 {
+    display: flex;
+    flex-direction: column;
+    flex: 0.5 1 100em;
+}
+
+.footer-top-section-2,
+.footer-top-section-3 {
+    text-align: center;
+}
+
+.footer-top-section-2 > a,
+.footer-top-section-3 > a {
+    color: white;
+}
+
+#footer-guidon-logo-description{
+    width: 80%;
+    height: auto;
+}
+
+/* footer - bottom */
+footer > .bottom {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-bottom-section-2 {
+    margin-left: 0.5em;
+    text-align: center;
+}
+
+.footer-bottom-section-2 > a {
+    color: white;
 }

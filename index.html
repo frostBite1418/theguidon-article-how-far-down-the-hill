@@ -94,12 +94,14 @@
             <label for="name">Name*</label>
             <input type="text" name="author" id="author">
             <label for="email">Email*</label>
-            <input type="email" name="emaill" id="email">
+            <input type="email" name="email" id="email">
             <p>
                 <input type="checkbox" name="checkbox" id="checkbox">
                  Save my name, email, and website in this browser for the next time I comment.
             </p>
-            <input type="submit" value="Post Comment">
+            <div>
+                <input type="submit" value="Post Comment" id="post-comment">
+            </div>
         </div>
 
         <!-- Related articles -->
@@ -173,6 +175,73 @@
                 </div>
             </div>
         </div>
+
+        <!-- Tell us what you think section -->
+        <div class="tell-us-what-you-think">
+            <div class="tell-us-what-you-think-wrapper-1">
+                <h2>Tell us what you think!</h2>
+                <p>Have any questions? Send us a message through the form below.</p>
+                <label for="email">Email</label>
+                <input type="email" name="email">
+                <label for="comment">Message</label>
+                <textarea name="comment" id="comment" cols="45" rows="8"></textarea>
+                <div>
+                    <input type="submit" value="Send" id="send">
+                </div>
+            </div>
+            <div class="tell-us-what-you-think-wrapper-2">
+                <h2>Take the Lede</h2>
+                <p>Fill out our form in the Contribute page and write for The GUIDON! Click the button below to view our Take the Lede Crowdsourcing Form.</p>
+                <a href="">Contribute</a>
+            </div>
+        </div>
     </main>
+
+    <!-- footer -->
+         <footer>
+            <div class="top">
+                <div class="footer-top-section-1">
+                    <div class="footer-guidon-logo">
+                        <img src="./pictures/guidon_logo.svg" alt="Guidon logo" id="footer-guidon-logo-description">
+                    </div>
+                    <p>The GUIDON is the official student publication of the Ateneo de Manila University.</p>
+                </div>
+                <div class="footer-top-section-2">
+                    <a href="">NEWS</a>
+                    <a href="">OPINION</a>
+                    <a href="">SPORTS</a>
+                    <a href="">BEYOND LOYOLA</a>
+                    <a href="">FEATURES</a>
+                    <a href="">INQUIRY</a>
+                </div>
+                <div class="footer-top-section-3">
+                    <a href="">VANTAGE MAGAZINE</a>
+                    <a href="">SCITECH</a>
+                    <a href="">INTERACTIVES</a>
+                    <a href="">ARCHIVES</a>
+                    <a href="">TAKE THE LEDE</a>
+                    <a href="">ABOUT</a>
+                </div>
+                <div class="footer-top-section-4">
+                    <span>Like reading The GUIDON? Subscribe to our newsletter</span>
+                    <span>
+                        <input type="text" id="footer-email" name="email" placeholder="Email address">
+                        <input type="button" id="footer-subscribe-button" class="submit-btn" value="Subscribe">
+                    </span>
+                </div>
+            </div>
+
+            <div class="bottom">
+                <div class="footer-bottom-section-1">
+                    <div>© 2022 The GUIDON All Rights Reserved</div>
+                    <div>Designed and developed by Digital Development 2019–2020 and 2022–2023</div>
+                </div>
+                <div class="footer-bottom-section-2">
+                    <a href="">Facebook</a>
+                    <a href="">X</a>
+                    <a href="">Instagram</a>
+                </div>
+            </div>
+         </footer>
 </body>
 </html>
