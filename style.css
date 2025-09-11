@@ -2,6 +2,7 @@
 * {
     padding: 0px;
     margin: 0px;
+    box-sizing: border-box;
 }
 
 .guidon-logo {
@@ -82,9 +83,35 @@ hr {
 .leave-feedback {
     display: flex;
     flex-direction: column;
+    margin-bottom: 4em;
 }
 
 .leave-feedback > h2,
 .leave-feedback > p {
     margin-bottom: 1em;
+}
+
+/* Related articles */
+.related-articles {
+    display: flex;
+    justify-content: center;
+}
+
+.related-articles > .article-wrapper {
+    margin: 1em;
+}
+
+.related-articles > .article-wrapper > .type {
+    display: flex;
+    justify-content: space-between;
+}
+
+.related-articles > .article-wrapper > image {
+    display: flex;
+}
+
+.related-articles > .article-wrapper >.image > img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
 }
