@@ -92,25 +92,30 @@ hr {
 }
 
 /* Related articles */
-.related-articles {
+.related-articles,
+.from-other-staffs-articles {
     display: flex;
     justify-content: center;
 }
 
-.related-articles > .article-wrapper {
+.related-articles > .article-wrapper,
+.from-other-staffs-articles > .article-wrapper {
     margin: 1em;
 }
 
-.related-articles > .article-wrapper > .type {
+.related-articles > .article-wrapper > .type,
+.from-other-staffs-articles > .article-wrapper > .type {
     display: flex;
     justify-content: space-between;
 }
 
-.related-articles > .article-wrapper > image {
+.related-articles > .article-wrapper > .image,
+.from-other-staffs-articles > .article-wrapper > .image {
     display: flex;
 }
 
-.related-articles > .article-wrapper >.image > img {
+.related-articles > .article-wrapper >.image > img,
+.from-other-staffs-articles > .article-wrapper > .image > img {
     width: 100%;
     height: 280px;
     object-fit: cover;
