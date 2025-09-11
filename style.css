@@ -1,0 +1,66 @@
+/* CSS reset */
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+.guidon-logo {
+    height: 25px;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    background-color: #1c4480;
+    padding: 20px 24px;
+}
+
+nav {
+    display: flex;
+    flex-direction: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5em;
+}
+
+nav > a {
+    font-size: 0.8em;
+}
+
+/* Body */
+main {
+    padding: 48px 64px;
+    font-family: "Chivo", sans-serif;
+    display: flex;
+    justify-content: center;
+    flex: 1;
+}
+
+.headline {
+    display: flex;
+    flex-direction: column;
+}
+
+.headline > .headline-information {
+    display: flex;
+    justify-content: space-between;
+}
+
+.main-image-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+.main-image-wrapper > img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 1em;
+}
+
+.main-image-wrapper > p {
+    text-align: center;
+    margin-bottom: 1em;
+}
