@@ -1,9 +1,18 @@
-/* CSS reset */
+@import url(https://db.onlinewebfonts.com/c/7aaee0e6806448d468c63f3a05f89a75?family=CHICO);
+
 * {
     padding: 0px;
     margin: 0px;
     box-sizing: border-box;
     line-height: 1.5em;
+    font-family: "Chivo-normal", sans-serif;
+}
+
+.Chivo-normal {
+  font-family: "Chivo-normal", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
 }
 
 .guidon-logo {
@@ -47,7 +56,7 @@ li > a {
     color: rgb(95, 95, 95);
     text-decoration: none;
     font-weight: bold;
-    font-family: Chivo, sans-serif;
+    font-family: "Chivo-normal", sans-serif;
 }
 
 .fixed-header{
@@ -57,7 +66,7 @@ li > a {
 /* Body */
 main {
     padding: 48px 64px;
-    font-family: Chivo, sans-serif;
+    font-family: "Chivo-normal", sans-serif;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -73,6 +82,7 @@ main {
 
 .headline > h3 {
     color: #8F181B;
+    font-weight: bold;
 }
 
 .headline > h2 {
@@ -89,7 +99,7 @@ main {
 h5,
 .headline-information > p {
     color: #6B6B6B;
-    font-family: "Chivo", sans-serif;
+    font-family: "Chivo-normal", sans-serif;
 }
 
 h5 > a {
@@ -121,8 +131,10 @@ hr {
 }
 
 /* Main text of the article */
-.article-text > p, .article-text > h3 {
+.article-text > p, 
+.article-text > h3 {
     margin-bottom: 1.5em;
+    font-family: "Chivo-normal", sans-serif;
 }
 
 /* feedback section */
@@ -137,32 +149,50 @@ hr {
     margin-bottom: 1em;
 }
 
+.required {
+    color: red;
+    
+}
+
+.feedback {
+    font-weight: bold;
+    font-size: 0.9em;
+    font-family: "Chivo-normal", sans-serif;
+    color: #6B6B6B;
+}
+
+label {
+    margin: 1em 0;
+}
+
 #post-comment {
-    width: 10em;
-    padding: 0.5em;
+    width: 15em;
+    padding: 0.5em 1em;
+    margin-bottom: 5em;
+    border: 1px solid #1c4480;
+    border-radius: 2px;
+    background-color: #1c4480;
+    color: white;
+    font-weight: bold;
 }
 
 /* Related articles and from other staffs articles*/
 .related-articles,
 .from-other-staffs-articles {
     display: flex;
-    justify-content: center;
 }
 
 .related-articles > .article-wrapper,
 .from-other-staffs-articles > .article-wrapper {
-    margin: 1em;
+    margin: 0.5em;
 }
 
 .related-articles > .article-wrapper > .type,
 .from-other-staffs-articles > .article-wrapper > .type {
     display: flex;
     justify-content: space-between;
-}
-
-.related-articles > .article-wrapper > .image,
-.from-other-staffs-articles > .article-wrapper > .image {
-    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
 }
 
 .related-articles > .article-wrapper >.image > img,
@@ -172,8 +202,30 @@ hr {
     object-fit: cover;
 }
 
+.image > a {
+    font-family: "Tiempos Headline", serif;
+    font-weight: normal;
+    color: black;
+    font-size: 21px;
+    text-decoration: none;
+}
+
 .from-other-staffs-articles {
     margin-bottom: 3em;
+}
+
+.inquiry {
+    padding: 0.2em;
+    background-color: #8F181B;
+    color: white;
+    font-weight: bold;
+}
+
+.sports {
+    padding: 0.2em;
+    background-color: #1c4480;;
+    color: white;
+    font-weight: bold;
 }
 
 /* Tell us what you think section */
@@ -189,10 +241,37 @@ hr {
     flex-direction: column;
 }
 
-#send {
-    margin: 1.5em 0;
-    width: 10em;
-    padding: 0.5em;
+.tell-us-what-you-think-wrapper-1 > h2,
+.tell-us-what-you-think-wrapper-2 > h2 {
+    font-family: "Tiempos Headline", serif;
+    font-weight: normal;
+    color: #1c489b;
+    font-size: 2em;
+}
+
+.tell-us-what-you-think-wrapper-1 > p,
+.tell-us-what-you-think-wrapper-2 > p {
+    font-size: 1.1em;
+}
+
+label {
+    font-weight: bold;
+    font-size: 0.9em;
+    font-family: "Chivo-normal", sans-serif;
+    color: #6B6B6B;
+}
+
+#send,
+button {
+    margin-top: 2em;
+    width: 15em;
+    padding: 1em;
+    margin-bottom: 5em;
+    border: 1px solid #1c4480;
+    border-radius: 2px;
+    background-color: #1c4480;
+    color: white;
+    font-weight: bold;
 }
 
 /* footer */
@@ -211,6 +290,7 @@ footer > .top {
     height: 208px;
     padding: 1em;
     gap: 0.5em;
+    margin: 0 2em;
 }
 
 .footer-top-section-1,
@@ -222,14 +302,16 @@ footer > .top {
     flex: 0.5 1 100em;
 }
 
-.footer-top-section-2,
-.footer-top-section-3 {
-    text-align: center;
+.footer-top-section-2 > a,
+.footer-top-section-3 > a {
+    color: white;
 }
 
 .footer-top-section-2 > a,
 .footer-top-section-3 > a {
-    color: white;
+    text-decoration: none;
+    margin: 0.2em;
+    font-weight: normal;
 }
 
 #footer-guidon-logo-description{
@@ -240,7 +322,7 @@ footer > .top {
 /* footer - bottom */
 footer > .bottom {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
 }
 
 .footer-bottom-section-2 {

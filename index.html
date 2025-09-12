@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>How far down the hill? Assessing engagement in formation programs </title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
     <div class="fixed-header">
@@ -33,7 +36,7 @@
     <main>
         <!-- Body: Headline, Author, Share links, Picture, Attribution -->
         <div class="headline">
-            <h3 class="tag inquiry">Inquiry</h3>
+            <h3 class="tag">Inquiry</h3>
             <h2>How far down the hill? Assessing engagement in formation programs </h2>
             <div class="headline-information">
                 <span>
@@ -93,11 +96,11 @@
         <div class="leave-feedback">
             <h2>How do you feel about the article?</h2>
             <p>Leave a comment below about the article. Your email address will not be published. Required fields are marked <span class="required">*</span>.</p>
-            <label for="comment">Comment <span class="required">*</span></label>
+            <label for="comment" class="feedback">Comment <span class="required">*</span></label>
             <textarea name="comment" id="comment" cols="45" rows="8"></textarea>
-            <label for="name">Name <span class="required">*</span></label>
+            <label for="name" class="feedback">Name <span class="required">*</span></label>
             <input type="text" name="author" id="author">
-            <label for="email">Email <span class="required">*</span></label>
+            <label for="email" class="feedback">Email <span class="required">*</span></label>
             <input type="email" name="email" id="email">
             <p>
                 <input type="checkbox" name="checkbox" id="checkbox">
@@ -185,9 +188,9 @@
             <div class="tell-us-what-you-think-wrapper-1">
                 <h2>Tell us what you think!</h2>
                 <p>Have any questions? Send us a message through the form below.</p>
-                <label for="email">Email</label>
+                <label for="email" id="email-address">EMAIL ADDRESS</label>
                 <input type="email" name="email">
-                <label for="comment">Message</label>
+                <label for="comment" id="message">MESSAGE</label>
                 <textarea name="comment" id="comment" cols="45" rows="8"></textarea>
                 <div>
                     <input type="submit" value="Send" id="send">
@@ -196,7 +199,7 @@
             <div class="tell-us-what-you-think-wrapper-2">
                 <h2>Take the Lede</h2>
                 <p>Fill out our form in the Contribute page and write for The GUIDON! Click the button below to view our Take the Lede Crowdsourcing Form.</p>
-                <a href="">Contribute</a>
+                <div><button href="">Contribute</button></div>
             </div>
         </div>
     </main>
