@@ -7,33 +7,37 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <img src="./pictures/guidon_logo.svg" class="guidon-logo">
-    </header>
-    <nav>
-        <a href="">NEWS</a>
-        <a href="">OPINION</a>
-        <a href="">SPORTS</a>
-        <a href="">BEYOND LOYOLA</a>
-        <a href="">FEATURES</a>
-        <a href="">INQUIRY</a>
-        <a href="">VANTAGE MAGAZINE</a>
-        <a href="">SCITECH</a>
-        <a href="">INTERACTIVES</a>
-        <a href="">ARCHIVES</a>
-        <a href="">TAKE THE LEDE</a>
-        <a href="">ABOUT</a>
-        <a href="">Image</a>
-    </nav>
+    <div class="fixed-header">
+        <header>
+            <img src="./pictures/guidon_logo.svg" class="guidon-logo">
+        </header>
+        <nav>
+            <ul>
+                <li><a href="">NEWS</a></li>
+                <li><a href="">OPINION</a></li>
+                <li><a href="">SPORTS</a></li>
+                <li><a href="">BEYOND LOYOLA</a></li>
+                <li><a href="">FEATURES</a></li>
+                <li><a href="">INQUIRY</a></li>
+                <li><a href="">VANTAGE MAGAZINE</a></li>
+                <li><a href="">SCITECH</a></li>
+                <li><a href="">INTERACTIVES</a></li>
+                <li><a href="">ARCHIVES</a></li>
+                <li><a href="">TAKE THE LEDE</a></li>
+                <li><a href="">ABOUT</a></li>
+                <li><a href="">Image</a></li>
+            </ul>
+        </nav>
+    </div>
     
     <main>
         <!-- Body: Headline, Author, Share links, Picture, Attribution -->
         <div class="headline">
-            <h3>Inquiry</h3>
+            <h3 class="tag inquiry">Inquiry</h3>
             <h2>How far down the hill? Assessing engagement in formation programs </h2>
             <div class="headline-information">
                 <span>
-                <h4>By Jessica S. Carreon and Michie Sharizz Magdasoc</h4>
+                <h5>By <a href="">Jessica S. Carreon</a> and <a href="">Michie Sharizz Magdasoc</a></h5>
                 <h5>Published September 8, 2025 at 6:38 pm</h5>
                 </span>
                 <span>
@@ -88,12 +92,12 @@
         <!-- Feedback section -->
         <div class="leave-feedback">
             <h2>How do you feel about the article?</h2>
-            <p>Leave a comment below about the article. Your email address will not be published. Required fields are marked *.</p>
-            <label for="comment">Comment*</label>
+            <p>Leave a comment below about the article. Your email address will not be published. Required fields are marked <span class="required">*</span>.</p>
+            <label for="comment">Comment <span class="required">*</span></label>
             <textarea name="comment" id="comment" cols="45" rows="8"></textarea>
-            <label for="name">Name*</label>
+            <label for="name">Name <span class="required">*</span></label>
             <input type="text" name="author" id="author">
-            <label for="email">Email*</label>
+            <label for="email">Email <span class="required">*</span></label>
             <input type="email" name="email" id="email">
             <p>
                 <input type="checkbox" name="checkbox" id="checkbox">
@@ -110,7 +114,7 @@
         <div class="related-articles">
             <div class="article-wrapper">
                 <div class="type date">
-                    <span>Inquiry</span>
+                    <span class="tag inquiry">Inquiry</span>
                     <span>August 25, 2025</span>
                 </div>
                 <div class="image headline">
@@ -120,7 +124,7 @@
             </div>
             <div class="article-wrapper">
                 <div class="type date">
-                    <span>Inquiry</span>
+                    <span class="tag inquiry">Inquiry</span>
                     <span>June 1, 2025</span>               
                 </div>
                 <div class="image headline">
@@ -130,7 +134,7 @@
             </div>
             <div class="article-wrapper">
                 <div class="type date">
-                    <span>Inquiry</span>
+                    <span class="tag inquiry">Inquiry</span>
                     <span>May 18, 2025</span>
                 </div>
                 <div class="image headline">
@@ -146,7 +150,7 @@
         <div class="from-other-staffs-articles">
             <div class="article-wrapper">
                 <div class="type date">
-                    <span>SPORTS</span>
+                    <span class="tag sports">SPORTS</span>
                     <span>September 8, 2025</span>
                 </div>
                 <div class="image headline">
@@ -156,7 +160,7 @@
             </div>
             <div class="article-wrapper">
                 <div class="type date">
-                    <span>SPORTS</span>
+                    <span class="tag sports">SPORTS</span>
                     <span>September 7, 2025</span>
                 </div>
                 <div class="image headline">
@@ -166,7 +170,7 @@
             </div>
             <div class="article-wrapper">
                 <div class="type date">
-                    <span>SPORTS</span>
+                    <span class="tag sports">SPORTS</span>
                     <span>September 7, 2025</span>
                 </div>
                 <div class="image headline">
