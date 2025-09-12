@@ -310,8 +310,28 @@ footer > .top {
 .footer-top-section-2 > a,
 .footer-top-section-3 > a {
     text-decoration: none;
-    margin: 0.2em;
+    margin: 0.1em 1em;
     font-weight: normal;
+}
+
+.email-address-subscribe {
+    display: flex;
+    background-color: white;
+}
+
+#footer-email, 
+#footer-subscribe-button {
+    padding: 12px;
+    margin: 0;
+    background-color: white;
+    border: 0;
+} 
+
+#footer-subscribe-button{
+    font-size: 1.5em;
+    font-family: "Chico-normal", sans-serif;
+    color: #1c4480;
+    font-weight: bold;
 }
 
 #footer-guidon-logo-description{
